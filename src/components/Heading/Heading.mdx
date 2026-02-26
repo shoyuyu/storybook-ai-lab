@@ -1,0 +1,42 @@
+import {
+  Meta,
+  Title,
+  Subtitle,
+  Description,
+  Canvas,
+  Controls,
+  Stories,
+} from '@storybook/addon-docs/blocks'
+import * as HeadingStories from './Heading.stories'
+import { Heading } from './Heading'
+
+<Meta of={HeadingStories} />
+
+<Title />
+<Subtitle />
+<Description />
+<Canvas of={HeadingStories.Default} />
+<Controls of={HeadingStories.Default} />
+
+## 使用例
+
+Headingは、ページやセクションの見出しを一貫したスタイルで表示します。
+
+### セクション見出しの例
+
+<div>
+  <Heading as="h2" size="lg">
+    セクションタイトル
+  </Heading>
+  <p>このセクションの概要テキストです。</p>
+</div>
+
+## 使用方法
+
+`as` で見出しタグ、`size` と `variant` で見た目を指定し、見出し内容は `children` に渡します。
+
+## 注意事項
+
+`as` は `h1`〜`h6` の範囲で使用し、文書構造に沿った階層で指定してください。
+
+<Stories />

@@ -1,0 +1,43 @@
+import {
+  Meta,
+  Title,
+  Subtitle,
+  Description,
+  Canvas,
+  Controls,
+  Stories,
+} from '@storybook/addon-docs/blocks'
+import * as ButtonStories from './Button.stories'
+import { Button } from './Button'
+
+<Meta of={ButtonStories} />
+
+<Title />
+<Subtitle />
+<Description />
+<Canvas of={ButtonStories.Default} />
+<Controls of={ButtonStories.Default} />
+
+## 使用例
+
+Buttonは、ユーザー操作を実行するための基本コンポーネントです。
+
+### アクション群
+
+<div>
+  <Button label="保存" />
+  <span style={{ margin: '0 8px' }} />
+  <Button variant="primary" label="公開" />
+  <span style={{ margin: '0 8px' }} />
+  <Button variant="danger" label="削除" />
+</div>
+
+## 使用方法
+
+本文
+
+## 注意事項
+
+本文
+
+<Stories />

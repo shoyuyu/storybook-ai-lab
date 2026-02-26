@@ -1,0 +1,14 @@
+node_modules
+dist
+storybook-static
+coverage
+.vite
+.DS_Store
+
+# build outputs
+*.log
+
+# lockfile
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

@@ -1,0 +1,39 @@
+import {
+  Meta,
+  Title,
+  Subtitle,
+  Description,
+  Canvas,
+  Controls,
+  Stories,
+} from '@storybook/addon-docs/blocks'
+import * as HeaderStories from './Header.stories'
+import { Header } from './Header'
+
+<Meta of={HeaderStories} />
+
+<Title />
+<Subtitle />
+<Description />
+<Canvas of={HeaderStories.LoggedOut} />
+<Controls of={HeaderStories.LoggedOut} />
+
+## 使用例
+
+Headerは、ログイン状態に応じて表示を切り替えるレイアウト要素です。
+
+### ログイン状態の切り替え
+
+<div>
+  <Header onLogin={() => {}} onLogout={() => {}} onCreateAccount={() => {}} />
+</div>
+
+## 使用方法
+
+本文
+
+## 注意事項
+
+本文
+
+<Stories />

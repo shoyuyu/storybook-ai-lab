@@ -1,0 +1,47 @@
+import { Meta, Title, Subtitle, Description, Canvas, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as DividerStories from './Divider.stories';
+import { Divider } from './Divider';
+
+<Meta of={DividerStories} />
+
+<Title />
+<Subtitle />
+<Description />
+<Canvas of={DividerStories.Default} />
+<Controls of={DividerStories.Default} />
+
+## 使用例
+
+Dividerは、セクションやコンテンツを全幅の仕切りで視覚的に区別します。
+
+### 左カラムのメニュー
+
+<div className="divider-usage-example">
+  <div>
+    <h3>カテゴリ</h3>
+    <ul>
+      <li>カテゴリ A</li>
+      <li>カテゴリ B</li>
+      <li>カテゴリ C</li>
+    </ul>
+  </div>
+  <Divider />
+  <div>
+    <h3>条件</h3>
+    <ul>
+      <li>条件 A</li>
+      <li>条件 B</li>
+      <li>条件 C</li>
+    </ul>
+  </div>
+</div>
+
+## 使用方法
+
+本文
+
+## 注意事項
+
+本文
+
+<Stories />
